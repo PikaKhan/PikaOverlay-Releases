@@ -1,0 +1,5 @@
+PikaOverlay · Droits et composants tiers
+
+PikaKhan réserve ses droits sur les éléments originaux de PikaOverlay dont il est titulaire. Aucune licence générale de redistribution du code n’est accordée. L’utilisation est soumise aux conditions fournies avec PikaOverlay.
+
+Les composants, données et ressources de tiers restent soumis à leurs propres licences. Les droits accordés par ces licences sont préservés. Consulter les crédits et les notices de licence incluses.

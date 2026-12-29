@@ -1,0 +1,15 @@
+{
+  "format": "pika-bo",
+  "version": 1,
+  "order": {
+    "id": "pika-infinite-drush-huns-review",
+    "name": "Infinite Drush · pop non précisée · Classique",
+    "pages": [
+      "DÉPART HUNS\n1–6 [[unit:83]] → moutons.\n7–11 [[unit:83]] → [[resource:wood]] bois.\n12 [[unit:83]] → [[resource:boar]] sanglier\nenvoyer un villageois construire [[building:12]] caserne près du second [[resource:boar]] sanglier.\n13–16 [[unit:83]] → baies avec [[building:68]] moulin\nattendre 100 bois sur [[resource:boar]] sanglier si nécessaire.",
+      "MILICIENS EN CONTINU\nProduire 5 [[unit:74]] miliciens avec les 100 or de départ.\nConstruire [[building:584]] camp minier\n2 villageois à [[resource:gold]] l’or.\nViser 7 au bois\nnouveaux villageois sur arbres isolés, puis [[building:50]] ferme à chaque 60 bois.\nMaintenir la production du TC.",
+      "PRESSION ET PROTECTION\nContinuer les [[unit:74]] miliciens jusqu’à l’archerie et au premier archer adverse\nenviron 7–10 dans le témoignage.\nPréserver les unités et harceler sans combat défavorable.\nVers le Féodal adverse, 3–4 villageois ferment la base\ndoubler les palissades fragiles.",
+      "TRANSITION\nPasser [[tech:101]] Féodal\nposer [[building:101]] écurie et [[building:103]] forge, puis viser [[tech:102]] Châteaux.\nÀ l’arrivée : environ 10 bois, 10 or, reste nourriture.\nPréparer chevaliers + [[building:49]] siège\nnouveaux villageois au bois.",
+      "REPÈRES\nAvec une civilisation générique : passe avec environ un villageois de retard selon ton essai.\nRepères historiques : Féodal 15–16 min, Châteaux 18–20 min ; timings non mesurés dans ce retour.\n« Infinite » désigne une pression prolongée, arrêtée si l’adversaire sort des archers."
+    ]
+  }
+}
