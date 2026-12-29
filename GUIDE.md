@@ -8,7 +8,7 @@
 
 1. Si tu utilises déjà PikaOverlay, ouvre **Réglages → Général → Mises à jour de PikaOverlay** et clique sur **Sauvegarder maintenant**. Quitte ensuite l’application, y compris son icône près de l’horloge.
 2. Télécharge [PikaOverlay_Installation_1_0_01.exe](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.0.01/PikaOverlay_Installation_1_0_01.exe) sous **Assets**. Les archives « Source code » créées par GitHub contiennent la documentation du dépôt.
-3. Vérifie le fichier, puis ouvre-le avec ton compte Windows habituel. L’installation des dépendances nécessite Internet. Choisis ta langue, consulte les conditions et sélectionne les outils qui t’intéressent. Pour suivre ce guide, choisis **Match** et **BO**. Garde tes réglages si tu fais une mise à jour.
+3. Vérifie le fichier, puis ouvre-le avec ton compte Windows habituel. L’installation des dépendances nécessite Internet. Cette édition compilée utilise **CPython 3.14 x64** avec Tcl/Tk. Si tu as seulement une version plus ancienne, l’installeur te propose Python 3.14 via WinGet. Choisis ta langue, consulte les conditions et sélectionne les outils qui t’intéressent. Pour suivre ce guide, choisis **Match** et **BO**. Garde tes réglages si tu fais une mise à jour.
 4. Ouvre PikaOverlay et choisis le profil AoE II à suivre dans **Match**. Pour essayer les raccourcis, commence par une partie contre l’IA.
 
 <a id="verification"></a>
@@ -53,6 +53,30 @@ Pour ne conserver que la barre de contrôle, masque d’abord le bloc Match à l
 Clique sur l’étoile à droite des sous-onglets pour épingler l’outil actif ou le retirer. Pour lire un pseudo tronqué, maintiens la touche choisie dans **Interaction avec les overlays** en survolant son nom. Relâche la touche pour rétablir l’affichage initial.
 
 Pour garder les lettres nettes sur un fond discret, coche **Séparer fond et texte** et ajuste chaque curseur. La sortie audio se choisit sous le menu de langue.
+
+<a id="blasons"></a>
+
+## Lire les blasons dans Match
+
+Dans **Match**, choisis la **Taille de l’overlay**. Ces exemples utilisent deux joueurs fictifs. Nord joue les Huns et Brume joue les Francs.
+
+![Mode Standard avec les drapeaux, les blasons, les noms de civilisation et les Elo](match-standard.png)
+
+| Taille | Blason de chaque joueur | Nom de la civilisation |
+| --- | --- | --- |
+| Ultra simpliste | En option | Non |
+| Ultra compact | Oui | Non |
+| Simplifiée, Standard et Étendue | Oui | Oui, selon la place disponible |
+
+En **Ultra simpliste**, coche **Blasons des civilisations en mode Ultra simpliste** sous le choix de taille. Le réglage est conservé après redémarrage. Voici ce que donne la même partie une fois l’option activée.
+
+![Mode Ultra simpliste avec l’option des blasons activée](match-ultra.png)
+
+Si la partie masque les civilisations, le nom et le blason restent masqués. Si la civilisation est inconnue, le blason reste vide.
+
+## Contenu de l’édition compilée
+
+Le programme est distribué sous forme de bytecode CPython 3.14. L’installeur ne contient aucun fichier source Python de PikaOverlay. Les bibliothèques tierces installées séparément peuvent avoir leurs propres fichiers Python. L’outil expérimental de capture d’état du jeu est exclu de cette édition. La lecture classique des replays reste disponible.
 
 ## Si l’installation s’interrompt
 

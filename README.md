@@ -14,6 +14,12 @@ Combien de villageois faut-il au bois pour sortir tes premiers archers ? Choisis
 | N’afficher que la barre de contrôle | [Régler les overlays](GUIDE.md#affichage) |
 | Passer d’une version 0.9 à la 1.0 | [Sauvegarder et mettre à jour](GUIDE.md#installation) |
 
+## Reconnaître la civilisation de chaque joueur
+
+![Aperçu en mode Standard. Nord joue les Huns et Brume joue les Francs.](match-standard.png)
+
+Le drapeau indique le pays et le blason indique la civilisation jouée. Les modes **Simplifiée**, **Standard** et **Étendue** affichent aussi son nom. En mode **Ultra simpliste**, tu peux [activer les blasons](GUIDE.md#blasons) si tu le souhaites.
+
 ## Repérer tes outils
 
 Les étoiles indiquent tes trois raccourcis. Le bandeau bleu regroupe les rubriques principales. Le soulignement doré suit l’outil ouvert.
@@ -22,7 +28,7 @@ Les étoiles indiquent tes trois raccourcis. Le bandeau bleu regroupe les rubriq
 
 ## Installer la version stable
 
-Dans [Releases](https://github.com/PikaKhan/PikaOverlay-Releases/releases/latest), choisis **PikaOverlay_Installation_1_0_01.exe**. L’installation est manuelle. L’installeur est gratuit et non signé. Tu peux [contrôler son empreinte](GUIDE.md#verification) avant de l’ouvrir.
+Dans [Releases](https://github.com/PikaKhan/PikaOverlay-Releases/releases/latest), choisis **PikaOverlay_Installation_1_0_01.exe**. L’édition compilée utilise Python 3.14 x64. L’installeur peut le proposer via WinGet. L’installation est manuelle. L’installeur est gratuit et non signé. Tu peux [contrôler son empreinte](GUIDE.md#verification) avant de l’ouvrir.
 
 Le bouton **Trouver des BO sur PikaHorde ↗** se trouve sous **En partie → BO**. Pendant la maintenance du site, les [fiches sur GitHub](BO.md) et le catalogue intégré restent accessibles.
 
