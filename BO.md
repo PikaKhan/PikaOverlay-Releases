@@ -1,4 +1,4 @@
-# Choisir ton build order dans PikaOverlay 1.0.01
+# Choisir ton build order dans PikaOverlay 1.0.04
 
 **[Trouver des BO sur le site de la PikaHorde ↗](https://pikahorde.netlify.app/outils/pikaoverlay/bo/)** · [Accueil](README.md) · [Guide](GUIDE.md)
 
@@ -24,7 +24,7 @@ Tes 100 d’or de départ financent **cinq miliciens**. Garde ton forum en produ
 
 La fiche ne fixe aucune population de passage. Les anciens repères de 15 à 16 minutes pour le Féodal et de 18 à 20 minutes pour les châteaux n’ont pas été chronométrés lors de l’essai avec les Huns.
 
-**[Télécharger la fiche Infinite Drush Huns en JSON](Infinite-Drush-Huns.json)** · Sur GitHub, utilise le bouton de téléchargement du fichier brut. La fiche est déjà incluse dans PikaOverlay 1.0.01. Tu peux garder ce fichier pour une importation manuelle.
+**[Télécharger la fiche Infinite Drush Huns en JSON](Infinite-Drush-Huns.json)** · Sur GitHub, utilise le bouton de téléchargement du fichier brut. La fiche est déjà incluse dans PikaOverlay 1.0.04. Tu peux garder ce fichier pour une importation manuelle.
 
 *Source et crédits · [Drush All-in, communauté r/aoe2, août 2021](https://www.reddit.com/r/aoe2/comments/ow1xjg/). Exécution testée avec les Huns.*
 
@@ -34,7 +34,8 @@ Même si le site est en maintenance, tu disposes de **26 fiches de départ** sur
 
 1. Ouvre **En partie → BO** et choisis **Huns** pour l’Infinite Drush classique ou **Génériques** pour les 25 autres fiches de départ, dont la variante de PikaKhan.
 2. Sélectionne une ouverture dans **Build order du groupe**, puis active l’affichage du BO.
-3. Pour explorer les autres fiches, clique sur **Catalogue des BO**, recherche une civilisation ou une ouverture et choisis **Ajouter**. Pour ouvrir le site, clique sur **Trouver des BO sur PikaHorde ↗**.
+3. Si tu veux entendre chaque consigne, coche **Lire le BO à voix haute**. En jeu, passe à la ligne suivante avec **Ctrl+Alt+N**. [Choisir la voix et modifier le raccourci](GUIDE.md#lecture-vocale).
+4. Pour explorer les autres fiches, clique sur **Catalogue des BO**, recherche une civilisation ou une ouverture et choisis **Ajouter**. Pour ouvrir le site, clique sur **Trouver des BO sur PikaHorde ↗**.
 
 **Comment lire les chiffres ?** V7 désigne ton septième villageois. Dans un départ classique à 18 de population, tu as 17 villageois et ton éclaireur. Une indication comme **24+2** signifie que tu cliques le Féodal à 24 de population, puis que tu crées deux villageois au Féodal avant de cliquer l’âge des châteaux.
 

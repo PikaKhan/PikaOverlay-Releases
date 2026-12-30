@@ -1,4 +1,4 @@
-# PikaOverlay 1.0.01 · Conditions d’utilisation
+# PikaOverlay 1.0.04 · Conditions d’utilisation
 
 [Accueil](README.md) · [Guide](GUIDE.md)
 
@@ -9,7 +9,7 @@
 ## Français
 
 Conditions générales d’utilisation
-PikaOverlay 1.0.01
+PikaOverlay 1.0.04
 
 Même présenté comme sûr, un fichier peut être dangereux. Dans les limites prévues par la loi, vous êtes responsable du choix et de l’utilisation des fichiers que vous ajoutez et des dommages qui en résultent. Cette clause ne limite aucun droit ni aucune responsabilité que la loi interdit d’exclure. Vérifiez la provenance des fichiers, faites des sauvegardes et utilisez un antivirus à jour.
 
@@ -75,7 +75,7 @@ Musique propose aussi le lecteur et le tchat officiels Twitch. La connexion pass
 ## English
 
 Terms of use
-PikaOverlay 1.0.01
+PikaOverlay 1.0.04
 
 Even a file described as safe can be dangerous. To the extent permitted by law, you are responsible for the files you choose to add, how you use them and any resulting damage. This clause does not limit any rights or liabilities that cannot legally be excluded. Check the source of each file, keep backups and use up-to-date antivirus software.
 
@@ -141,7 +141,7 @@ Music also offers the official Twitch player and chat. Sign-in takes place on tw
 ## 简体中文
 
 使用条款
-PikaOverlay 1.0.01
+PikaOverlay 1.0.04
 
 即使标明安全的文件也可能存在危险。在法律允许的范围内，您应对所添加文件的选择和使用及由此造成的损害负责。本条款不限制法律规定不得排除的任何权利或责任。请核实文件来源，做好备份并使用及时更新的防病毒软件。
 
@@ -237,7 +237,7 @@ Twitch
 ## Español
 
 Condiciones de uso
-PikaOverlay 1.0.01
+PikaOverlay 1.0.04
 
 Incluso un archivo que se presenta como seguro puede ser peligroso. Dentro de los límites legales, usted es responsable de la elección y el uso de los archivos que añada y de los daños que se deriven de ello. Esta cláusula no limita los derechos ni las responsabilidades que la ley prohíbe excluir. Compruebe el origen de los archivos, haga copias de seguridad y mantenga actualizado su antivirus.
 
@@ -333,7 +333,7 @@ Música también ofrece el reproductor y chat oficiales de Twitch. El inicio de 
 ## Русский
 
 Условия использования
-PikaOverlay 1.0.01
+PikaOverlay 1.0.04
 
 Даже файл, который называют безопасным, может представлять опасность. В пределах, установленных законом, вы отвечаете за выбор и использование добавляемых файлов, а также за причинённый этим ущерб. Это условие не ограничивает права и ответственность, которые по закону нельзя исключить. Проверяйте происхождение файлов, создавайте резервные копии и регулярно обновляйте антивирус.
 
@@ -429,7 +429,7 @@ Twitch
 ## हिन्दी
 
 उपयोग की शर्तें
-PikaOverlay 1.0.01
+PikaOverlay 1.0.04
 
 जिस फ़ाइल को सुरक्षित बताया गया है, वह भी खतरनाक हो सकती है। कानून में तय सीमाओं के भीतर, आप जो फ़ाइलें जोड़ते हैं, उनके चुनाव, उपयोग और उनसे होने वाले नुकसान के लिए आप ज़िम्मेदार हैं। यह शर्त उन अधिकारों या ज़िम्मेदारियों को सीमित नहीं करती जिन्हें कानून के तहत हटाया नहीं जा सकता। फ़ाइलों के स्रोत की जाँच करें, बैकअप रखें और एंटीवायरस सॉफ़्टवेयर को अपडेट रखें।
 
@@ -525,7 +525,7 @@ Twitch
 ## Türkçe
 
 Kullanım koşulları
-PikaOverlay 1.0.01
+PikaOverlay 1.0.04
 
 Güvenli olduğu belirtilen bir dosya bile tehlikeli olabilir. Yasal sınırlar içinde, eklediğiniz dosyaların seçiminden, kullanımından ve bunlardan doğan zararlardan siz sorumlusunuz. Bu hüküm, kanunen ortadan kaldırılamayan hak ve sorumlulukları sınırlamaz. Dosyaların kaynağını doğrulayın, yedek alın ve güncel bir antivirüs programı kullanın.
 
@@ -621,7 +621,7 @@ Müzik ayrıca resmi Twitch oynatıcısını ve sohbetini sunar. Giriş twitch.t
 ## Deutsch
 
 Nutzungsbedingungen
-PikaOverlay 1.0.01
+PikaOverlay 1.0.04
 
 Auch eine als sicher bezeichnete Datei kann gefährlich sein. Soweit gesetzlich zulässig, sind Sie für die Auswahl und Nutzung der hinzugefügten Dateien sowie für daraus entstehende Schäden verantwortlich. Gesetzlich nicht ausschließbare Rechte und Haftung bleiben unberührt. Prüfen Sie die Herkunft der Dateien, erstellen Sie Sicherungskopien und verwenden Sie einen aktuellen Virenschutz.
 
@@ -717,7 +717,7 @@ Musik bietet auch den offiziellen Twitch-Player und Chat. Die Anmeldung erfolgt 
 ## Italiano
 
 Condizioni d’uso
-PikaOverlay 1.0.01
+PikaOverlay 1.0.04
 
 Anche un file presentato come sicuro può essere pericoloso. Nei limiti previsti dalla legge, l’utente è responsabile della scelta e dell’uso dei file che aggiunge e dei danni che ne derivano. Restano fermi i diritti e le responsabilità che la legge non consente di escludere. Verifica la provenienza dei file, crea copie di sicurezza e usa un antivirus aggiornato.
 
@@ -813,7 +813,7 @@ Musica offre anche il lettore e la chat ufficiali di Twitch. L’accesso avviene
 ## Tiếng Việt
 
 Điều khoản sử dụng
-PikaOverlay 1.0.01
+PikaOverlay 1.0.04
 
 Ngay cả tệp được giới thiệu là an toàn cũng có thể gây nguy hiểm. Trong phạm vi pháp luật cho phép, bạn chịu trách nhiệm về việc lựa chọn và sử dụng các tệp mình thêm vào cũng như mọi thiệt hại phát sinh từ đó. Điều khoản này không hạn chế bất kỳ quyền hay trách nhiệm nào mà pháp luật không cho phép loại trừ. Hãy kiểm tra nguồn gốc của tệp, sao lưu dữ liệu và cập nhật phần mềm diệt vi-rút.
 
@@ -909,7 +909,7 @@ Twitch
 ## 日本語
 
 利用規約
-PikaOverlay 1.0.01
+PikaOverlay 1.0.04
 
 安全とされているファイルでも危険な場合があります。法律で認められる範囲で、追加するファイルの選択と使用、およびそれらに起因する損害については、利用者が責任を負います。本条項は、法律で除外が認められていない権利や責任を制限しません。ファイルの入手元を確認し、バックアップを作成して、最新のウイルス対策ソフトを使用してください。
 
@@ -1005,7 +1005,7 @@ Twitch
 ## Čeština
 
 Podmínky použití
-PikaOverlay 1.0.01
+PikaOverlay 1.0.04
 
 I soubor označený jako bezpečný může být nebezpečný. V mezích stanovených zákonem odpovídáte za výběr a používání přidaných souborů i za případné škody, které tím vzniknou. Toto ustanovení neomezuje práva ani odpovědnost, které ze zákona nelze vyloučit. Ověřujte původ souborů, vytvářejte zálohy a používejte aktuální antivirový program.
 
