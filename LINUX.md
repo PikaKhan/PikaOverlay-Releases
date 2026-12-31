@@ -1,5 +1,14 @@
 # PikaOverlay 1.2.00 pour Linux et SteamOS
 
+> [!WARNING]
+> **Linux et SteamOS · Version expérimentale**
+>
+> Aucun test manuel n’a pu être réalisé sous Linux ni sous SteamOS. Seuls des tests automatisés ont été exécutés sur un bureau Linux virtuel.
+>
+> **Experimental Linux and SteamOS release**
+>
+> No one has tested this version manually on Linux or SteamOS. Only automated tests have run on a virtual Linux desktop.
+
 **[Bêta 1 pour x86_64](https://github.com/PikaKhan/PikaOverlay-Releases/releases/tag/v1.2.00-linux-beta.1)** · [Version stable Windows](https://github.com/PikaKhan/PikaOverlay-Releases/releases/latest)
 
 [**Linux PC · AppImage**](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.2.00-linux-beta.1/PikaOverlay-1.2.00-x86_64.AppImage) · [**SteamOS · Flatpak**](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.2.00-linux-beta.1/PikaOverlay-1.2.00-SteamOS-x86_64.flatpak) · [**Guide PDF**](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.2.00-linux-beta.1/PikaOverlay_Linux_SteamOS_1_2_00.pdf) · [SHA-256](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.2.00-linux-beta.1/SHA256SUMS-linux-1.2.00.txt)
@@ -8,18 +17,18 @@ Sur Steam Deck, commence en **mode Bureau**. Lance AoE II DE en mode fenêtré s
 
 ![Panneau Deck affichant la deuxième étape de l’Infinite Drush Huns](deck-linux-1-2-00.png)
 
-## Ce que tu peux utiliser
+## Fonctions incluses et limites connues
 
 | État | Fonctions |
 | --- | --- |
-| Disponibles | Match, Elo, favoris, alertes, AoE Dex, statistiques, arbre des technologies et 26 build orders avec lecture vocale. |
-| Disponibles | Lexique, calculateur économique, duels théoriques entre unités, notes, équilibrage des équipes et clans. |
+| Inclus dans la bêta | Match, Elo, favoris, alertes, AoE Dex, statistiques, arbre des technologies et 26 build orders avec lecture vocale. |
+| Inclus dans la bêta | Lexique, calculateur économique, duels théoriques entre unités, notes, équilibrage des équipes et clans. |
 | Partiel | Les raccourcis et les clics traversants utilisent X11 ou XWayland. Sous Flatpak, la détection du jeu et l’accès aux fichiers locaux peuvent être limités. Le texte et le fond partagent la même opacité. |
 | Expérimental | En mode Jeu, Gamescope affiche le BO ou un résumé du match en lecture seule. Le BO est prioritaire. Un seul écran actif et une couche d’affichage libre sont nécessaires. |
 | Encore à porter | Barre de contrôle Discord, lecteur de musique, vidéos et directs, tchat multicanal, commandes OBS, PikaCast pour CaptureAge et capture en direct. |
 | Absents de cette bêta | Dessin, images en surimpression, roue et Firebot, tournois, échecs, Go, Shogi et modules dédiés aux autres jeux. |
 
-Les deux paquets ont été testés sur un bureau virtuel X11 en 1280 × 800, avec démarrage, bascule du panneau Deck et fermeture. Le Flatpak a aussi été testé après installation. Il reste à valider une partie réelle d’AoE II DE et le mode Jeu sur un Steam Deck physique.
+Les tests automatisés ont vérifié le démarrage des deux paquets, l’ouverture et la fermeture du panneau Deck et la fermeture de l’application sur un bureau X11 virtuel en 1280 × 800. Ils ont aussi vérifié le lancement du Flatpak après installation. Le fonctionnement en partie réelle sur AoE II DE et sur un Steam Deck physique reste à confirmer.
 
 ## Installation
 
