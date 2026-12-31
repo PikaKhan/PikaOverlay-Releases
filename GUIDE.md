@@ -1,13 +1,13 @@
 # Ta première partie avec PikaOverlay
 
-[Accueil](README.md) · [Téléchargement Windows x64](https://github.com/PikaKhan/PikaOverlay-Releases/releases/latest) · [Catalogue PikaHorde](https://pikahorde.netlify.app/outils/pikaoverlay/bo/) · [Fiches de BO sur GitHub](BO.md)
+[Accueil](README.md) · [Guide PDF 1.1.01](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.1.01/PikaOverlay_Guide_1_1_01.pdf) · [Téléchargement Windows x64](https://github.com/PikaKhan/PikaOverlay-Releases/releases/latest) · [Catalogue PikaHorde](https://pikahorde.netlify.app/outils/pikaoverlay/bo/) · [Fiches de BO sur GitHub](BO.md)
 
 <a id="installation"></a>
 
 ## Installer ou mettre à jour
 
 1. Si tu utilises déjà PikaOverlay, ouvre **Réglages → Général → Mises à jour de PikaOverlay** et clique sur **Sauvegarder maintenant**. Quitte ensuite l’application, y compris son icône près de l’horloge.
-2. Télécharge [PikaOverlay_Installation_1_0_04.exe](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.0.04/PikaOverlay_Installation_1_0_04.exe) sous **Assets**. Les archives « Source code » créées par GitHub contiennent la documentation du dépôt.
+2. Télécharge [PikaOverlay_Installation_1_1_01.exe](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.1.01/PikaOverlay_Installation_1_1_01.exe) sous **Assets**. Les archives « Source code » créées par GitHub contiennent la documentation du dépôt.
 3. Vérifie le fichier, puis ouvre-le avec ton compte Windows habituel. L’installation des dépendances nécessite Internet. Cette édition compilée utilise **CPython 3.14 x64** avec Tcl/Tk. Si tu as seulement une version plus ancienne, l’installeur te propose Python 3.14 via WinGet. Choisis ta langue, consulte les conditions et sélectionne les outils qui t’intéressent. Pour suivre ce guide, choisis **Match** et **BO**. Garde tes réglages si tu fais une mise à jour.
 4. Ouvre PikaOverlay et choisis le profil AoE II à suivre dans **Match**. Pour essayer les raccourcis, commence par une partie contre l’IA.
 
@@ -20,10 +20,10 @@ Dans **Mises à jour de PikaOverlay**, coche **Rechercher les mises à jour au d
 L’installeur ne porte pas de signature Authenticode. Dans le dossier de téléchargement, ouvre PowerShell et exécute cette commande.
 
 ```powershell
-Get-FileHash .\PikaOverlay_Installation_1_0_04.exe -Algorithm SHA256
+Get-FileHash .\PikaOverlay_Installation_1_1_01.exe -Algorithm SHA256
 ```
 
-Compare le résultat à [l’empreinte de la version 1.0.04](SHA256SUMS.txt). La casse des lettres est sans importance. Si les valeurs diffèrent, n’ouvre pas le fichier. Cette comparaison contrôle l’intégrité du téléchargement. Elle n’authentifie pas l’éditeur.
+Compare le résultat à [l’empreinte de la version 1.1.01](SHA256SUMS.txt). La casse des lettres est sans importance. Si les valeurs diffèrent, n’ouvre pas le fichier. Cette comparaison contrôle l’intégrité du téléchargement. Elle n’authentifie pas l’éditeur.
 
 ## Choisir une ouverture
 

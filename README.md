@@ -2,7 +2,7 @@
 
 # PikaOverlay
 
-**[Télécharger la 1.0.04 pour Windows x64](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.0.04/PikaOverlay_Installation_1_0_04.exe)** · [Guide de démarrage](GUIDE.md) · **[Trouver des BO sur PikaHorde ↗](https://pikahorde.netlify.app/outils/pikaoverlay/bo/)** · [Lire les fiches ici](BO.md)
+**[Télécharger la 1.1.01 pour Windows x64](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.1.01/PikaOverlay_Installation_1_1_01.exe)** · [Guide PDF](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.1.01/PikaOverlay_Guide_1_1_01.pdf) · [Installation](GUIDE.md) · **[Trouver des BO sur PikaHorde ↗](https://pikahorde.netlify.app/outils/pikaoverlay/bo/)** · [Lire les fiches ici](BO.md)
 
 > [!WARNING]
 > **Linux et SteamOS · Version expérimentale**
@@ -28,11 +28,14 @@ Combien de villageois faut-il au bois pour sortir tes premiers archers ? Choisis
 | N’afficher que la barre de contrôle | [Régler les overlays](GUIDE.md#affichage) |
 | Mettre à jour PikaOverlay | [Sauvegarder et mettre à jour](GUIDE.md#installation) |
 
-## Nouveautés de la version stable Windows 1.0.04
+## Nouveautés de la version stable Windows 1.1.01
 
-- Une **voix Windows** lit chaque consigne du BO. Avance à ton rythme avec **Ctrl+Alt+N** ou le raccourci de ton choix.
-- Sur le **panneau Match**, les icônes Œil, Arbre des technologies et Actualiser laissent voir le fond. Les poignées à six points aussi. Les zones de clic gardent leur taille.
-- Dans **Réglages**, recherche « blasons », « écussons » ou « emblèmes » pour trouver la même option. Tu peux aussi activer les [notifications de mise à jour](GUIDE.md#installation).
+- Ouvre **Mes réglages** pour choisir un profil d’usage, épingler tes options, réorganiser les onglets ou annuler une modification.
+- Dans **Match**, retrouve tes réglages en six rubriques et repère les alertes en pause. Compare l’aperçu en jeu et en fin de partie avant de choisir quand afficher l’Elo.
+- Active **BO focalisé** pour garder la consigne en cours au centre. La lecture vocale reste indépendante.
+- Dans **Placement**, verrouille tes blocs ou utilise **Retrouver mes overlays** pour les ramener sur l’écran principal.
+
+[Voir les détails de la 1.1.01](https://github.com/PikaKhan/PikaOverlay-Releases/releases/tag/v1.1.01) · [Activer les notifications de mise à jour](GUIDE.md#installation)
 
 ![Mode Ultra compact de la 1.0.04 avec deux joueurs fictifs et les trois icônes sans fond](match-compact-1-0-04.png)
 
@@ -52,7 +55,7 @@ Les étoiles indiquent tes trois raccourcis. Le bandeau bleu regroupe les rubriq
 
 ## Installer la version stable Windows
 
-Dans [Releases](https://github.com/PikaKhan/PikaOverlay-Releases/releases/latest), choisis **PikaOverlay_Installation_1_0_04.exe**. L’édition compilée utilise Python 3.14 x64. L’installeur peut le proposer via WinGet. L’installation est manuelle. L’installeur est gratuit et non signé. Tu peux [contrôler son empreinte](GUIDE.md#verification) avant de l’ouvrir.
+Dans [Releases](https://github.com/PikaKhan/PikaOverlay-Releases/releases/latest), choisis **PikaOverlay_Installation_1_1_01.exe**. L’édition compilée utilise Python 3.14 x64. L’installeur peut le proposer via WinGet. L’installation est manuelle. L’installeur est gratuit et non signé. Tu peux [contrôler son empreinte](GUIDE.md#verification) avant de l’ouvrir.
 
 Le bouton **Trouver des BO sur PikaHorde ↗** se trouve sous **En partie → BO**. Pendant la maintenance du site, les [fiches sur GitHub](BO.md) et le catalogue intégré restent accessibles.
 
