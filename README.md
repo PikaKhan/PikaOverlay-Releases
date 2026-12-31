@@ -1,8 +1,12 @@
 ![PikaOverlay, la bannière de la PikaHorde](banniere.png)
 
-# PikaOverlay 1.0.04
+# PikaOverlay
 
 **[Télécharger la 1.0.04 pour Windows x64](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.0.04/PikaOverlay_Installation_1_0_04.exe)** · [Guide de démarrage](GUIDE.md) · **[Trouver des BO sur PikaHorde ↗](https://pikahorde.netlify.app/outils/pikaoverlay/bo/)** · [Lire les fiches ici](BO.md)
+
+**[Linux et SteamOS · Bêta 1.2.00](https://github.com/PikaKhan/PikaOverlay-Releases/releases/tag/v1.2.00-linux-beta.1)** · [Installation et fonctions encore à porter](LINUX.md) · [Guide PDF](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.2.00-linux-beta.1/PikaOverlay_Linux_SteamOS_1_2_00.pdf)
+
+Sur Steam Deck, commence en mode Bureau. L’affichage en mode Jeu reste expérimental. La bêta Linux est indépendante de la version stable Windows. Le dépôt de développement reste privé.
 
 Combien de villageois faut-il au bois pour sortir tes premiers archers ? Choisis ton ouverture avant la partie et suis les étapes à l’écran ou écoute chaque consigne dans **Age of Empires II: Definitive Edition**. PikaOverlay peut aussi afficher les Elo, tes statistiques de session et tes raccourcis.
 
@@ -15,7 +19,7 @@ Combien de villageois faut-il au bois pour sortir tes premiers archers ? Choisis
 | N’afficher que la barre de contrôle | [Régler les overlays](GUIDE.md#affichage) |
 | Mettre à jour PikaOverlay | [Sauvegarder et mettre à jour](GUIDE.md#installation) |
 
-## Nouveautés de la version stable
+## Nouveautés de la version stable Windows 1.0.04
 
 - Une **voix Windows** lit chaque consigne du BO. Avance à ton rythme avec **Ctrl+Alt+N** ou le raccourci de ton choix.
 - Sur le **panneau Match**, les icônes Œil, Arbre des technologies et Actualiser laissent voir le fond. Les poignées à six points aussi. Les zones de clic gardent leur taille.
@@ -37,7 +41,7 @@ Les étoiles indiquent tes trois raccourcis. Le bandeau bleu regroupe les rubriq
 
 ![Navigation entre Match, Favoris, AoE Dex, Lecteur et Réglages](navigation.gif)
 
-## Installer la version stable
+## Installer la version stable Windows
 
 Dans [Releases](https://github.com/PikaKhan/PikaOverlay-Releases/releases/latest), choisis **PikaOverlay_Installation_1_0_04.exe**. L’édition compilée utilise Python 3.14 x64. L’installeur peut le proposer via WinGet. L’installation est manuelle. L’installeur est gratuit et non signé. Tu peux [contrôler son empreinte](GUIDE.md#verification) avant de l’ouvrir.
 
