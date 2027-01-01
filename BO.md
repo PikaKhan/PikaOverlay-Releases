@@ -1,4 +1,4 @@
-# Choisir ton build order dans PikaOverlay 1.1.01
+# Choisir ton build order dans PikaOverlay 1.1.04
 
 **[Trouver des BO sur le site de la PikaHorde ↗](https://pikahorde.netlify.app/outils/pikaoverlay/bo/)** · [Accueil](README.md) · [Guide](GUIDE.md)
 
@@ -24,7 +24,7 @@ Tes 100 d’or de départ financent **cinq miliciens**. Garde ton forum en produ
 
 La fiche ne fixe aucune population de passage. Les anciens repères de 15 à 16 minutes pour le Féodal et de 18 à 20 minutes pour les châteaux n’ont pas été chronométrés lors de l’essai avec les Huns.
 
-**[Télécharger la fiche Infinite Drush Huns en JSON](Infinite-Drush-Huns.json)** · Sur GitHub, utilise le bouton de téléchargement du fichier brut. La fiche est déjà incluse dans PikaOverlay 1.1.01. Tu peux garder ce fichier pour une importation manuelle.
+**[Télécharger la fiche Infinite Drush Huns en JSON](Infinite-Drush-Huns.json)** · Sur GitHub, utilise le bouton de téléchargement du fichier brut. La fiche est déjà incluse dans PikaOverlay 1.1.04. Tu peux garder ce fichier pour une importation manuelle.
 
 *Source et crédits · [Drush All-in, communauté r/aoe2, août 2021](https://www.reddit.com/r/aoe2/comments/ow1xjg/). Exécution testée avec les Huns.*
 

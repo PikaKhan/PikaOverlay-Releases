@@ -1,14 +1,19 @@
 # Ta première partie avec PikaOverlay
 
-[Accueil](README.md) · [Guide PDF 1.1.01](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.1.01/PikaOverlay_Guide_1_1_01.pdf) · [Téléchargement Windows x64](https://github.com/PikaKhan/PikaOverlay-Releases/releases/latest) · [Catalogue PikaHorde](https://pikahorde.netlify.app/outils/pikaoverlay/bo/) · [Fiches de BO sur GitHub](BO.md)
+[Accueil](README.md) · [Guide PDF 1.1.04](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.1.04/PikaOverlay_Guide_1_1_04.pdf) · [Téléchargement Windows x64](https://github.com/PikaKhan/PikaOverlay-Releases/releases/latest) · [Catalogue PikaHorde](https://pikahorde.netlify.app/outils/pikaoverlay/bo/) · [Fiches de BO sur GitHub](BO.md)
+
+[Vérifier le téléchargement](#verification) · [Session et objectif Elo](#session) · [Hall of Shame](#hall) · [Alertes Lame et AoE Dex](#alertes) · [Crédits](#credits)
+
+> [!IMPORTANT]
+> À la première ouverture de la 1.1.04, **Faible conso** est décoché, même si tu l’avais activé. PikaOverlay peut donc charger davantage de données. Pour limiter les téléchargements, recoche cette case dans **Réglages → Général** ou en haut à droite du Hall. Ton choix sera conservé aux prochains démarrages.
 
 <a id="installation"></a>
 
 ## Installer ou mettre à jour
 
 1. Si tu utilises déjà PikaOverlay, ouvre **Réglages → Général → Mises à jour de PikaOverlay** et clique sur **Sauvegarder maintenant**. Quitte ensuite l’application, y compris son icône près de l’horloge.
-2. Télécharge [PikaOverlay_Installation_1_1_01.exe](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.1.01/PikaOverlay_Installation_1_1_01.exe) sous **Assets**. Les archives « Source code » créées par GitHub contiennent la documentation du dépôt.
-3. Vérifie le fichier, puis ouvre-le avec ton compte Windows habituel. L’installation des dépendances nécessite Internet. Cette édition compilée utilise **CPython 3.14 x64** avec Tcl/Tk. Si tu as seulement une version plus ancienne, l’installeur te propose Python 3.14 via WinGet. Choisis ta langue, consulte les conditions et sélectionne les outils qui t’intéressent. Pour suivre ce guide, choisis **Match** et **BO**. Garde tes réglages si tu fais une mise à jour.
+2. Télécharge [PikaOverlay_Installation_1_1_04.exe](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.1.04/PikaOverlay_Installation_1_1_04.exe) sous **Assets**. Les archives « Source code » créées par GitHub contiennent la documentation du dépôt.
+3. Vérifie le fichier, puis ouvre-le avec ton compte Windows habituel. L’installation des dépendances nécessite Internet. Cette édition compilée utilise **CPython 3.14 x64** avec Tcl/Tk. Si tu as seulement une version plus ancienne, l’installeur te propose Python 3.14 via WinGet. Choisis ta langue, consulte les conditions et sélectionne les outils qui t’intéressent. Pour commencer, choisis **Match** et **BO**. Ajoute **Stats** pour préparer des fiches et **AoE Dex** pour suivre ta collection de pays. Garde tes réglages si tu fais une mise à jour.
 4. Ouvre PikaOverlay et choisis le profil AoE II à suivre dans **Match**. Pour essayer les raccourcis, commence par une partie contre l’IA.
 
 Dans **Mises à jour de PikaOverlay**, coche **Rechercher les mises à jour au démarrage** pour être averti dans les réglages quand une nouvelle version stable est disponible sur GitHub. Tu peux aussi cliquer sur **Vérifier maintenant**. L’installation reste manuelle.
@@ -20,10 +25,55 @@ Dans **Mises à jour de PikaOverlay**, coche **Rechercher les mises à jour au d
 L’installeur ne porte pas de signature Authenticode. Dans le dossier de téléchargement, ouvre PowerShell et exécute cette commande.
 
 ```powershell
-Get-FileHash .\PikaOverlay_Installation_1_1_01.exe -Algorithm SHA256
+Get-FileHash .\PikaOverlay_Installation_1_1_04.exe -Algorithm SHA256
 ```
 
-Compare le résultat à [l’empreinte de la version 1.1.01](SHA256SUMS.txt). La casse des lettres est sans importance. Si les valeurs diffèrent, n’ouvre pas le fichier. Cette comparaison contrôle l’intégrité du téléchargement. Elle n’authentifie pas l’éditeur.
+Compare le résultat à [l’empreinte de la version 1.1.04](https://github.com/PikaKhan/PikaOverlay-Releases/blob/v1.1.04/SHA256SUMS.txt). La casse des lettres est sans importance. Si les valeurs diffèrent, n’ouvre pas le fichier. Cette comparaison contrôle l’intégrité du téléchargement. Elle n’authentifie pas l’éditeur.
+
+<a id="session"></a>
+
+## Suivre une session et fixer un objectif Elo
+
+Dans **Match → Progression personnelle → Objectif Elo**, choisis le favori, sélectionne **RM 1v1** ou **RM TG**, saisis ta cible et clique sur **Enregistrer l’objectif**. **Ctrl+J** passe au favori suivant et affiche sa progression. Changer la cible conserve l’Elo de départ.
+
+Le bilan repart à zéro après **4 heures sans jouer**, même en laissant PikaOverlay ouvert. Si ta dernière partie finit à 14 h, une nouvelle partie commencée à 17 h 59 continue la session. À 18 h, la pause atteint quatre heures et une nouvelle session commence. Ton objectif et ton historique sont conservés.
+
+- Les comptes regroupés dans un favori partagent la session. Une partie commune ne compte qu’une fois.
+- Une partie en équipe prolonge la session. La variation d’Elo du bilan porte sur les duels classés RM.
+- Une partie en cours attend son résultat. Le lancement de l’application et le bouton **Nouvelle session** restent des points de départ.
+
+<a id="hall"></a>
+
+## Préparer le Hall of Shame
+
+Ouvre **Match → Alertes adverses → Hall of Shame · local → Ouvrir le Hall**. Garde **Suivi local** coché. Le Hall conserve sur ce PC jusqu’à **200 fiches** et se remplit à chaque rencontre. Il ne télécharge pas de classement mondial.
+
+| Pour… | Procédure |
+| --- | --- |
+| Préparer un profil avant la partie | Dans **Stats**, sélectionne le profil puis clique sur **Analyser / actualiser**. |
+| Préparer plusieurs profils | Dans le Hall, clique sur **Importer des ID** et choisis un fichier JSON du Hall de 1 à 32 profils. PikaOverlay interroge Companion et recalcule les indices. |
+| Actualiser un adversaire connu | Sélectionne sa ligne puis clique sur **Actualiser la fiche**. |
+
+### Si le tableau est vide et les boutons sont grisés
+
+Le message **Suivi suspendu** énumère les causes actives. Une pause masque les fiches enregistrées. Elles réapparaissent à la reprise.
+
+1. Vérifie que le jeu sélectionné est **Age of Empires II** et que **Suivi local** est coché.
+2. Décoche **Faible conso** en haut à droite du Hall. Le réglage est commun à toute l’application.
+3. Dans **Match → Joueurs et Elo → Afficher l’Elo**, choisis **Toujours** pour consulter le Hall pendant la partie. **À la fin** suspend le suivi tant que l’Elo est masqué en jeu. **Jamais** maintient la pause.
+
+### À quelle fréquence les fiches sont-elles mises à jour ?
+
+Dans **Match → Alertes adverses → Alerte smurf → Mise à jour de la base locale**, choisis **À chaque lancement** ou un intervalle allant jusqu’à **30 jours**. Le délai par défaut est de **7 jours**. Si la liste est grisée, vérifie que l’alerte smurf est activée.
+
+Hors partie, le suivi vérifie au lancement puis toutes les heures quelles fiches, parmi les **32 plus récentes**, ont atteint le délai choisi. Une nouvelle rencontre déclenche sa propre vérification, même pour un adversaire connu. Les **30 derniers jours** du bilan désignent la période analysée, indépendamment de cette fréquence.
+
+<a id="alertes"></a>
+
+## Comprendre les alertes Lame et AoE Dex
+
+- **Lame**. Dans **Match → Alertes adverses → Lame**, active la détection automatique si tu souhaites utiliser les replays. En duel RM classé, l’alerte vérifie les indices récents de l’adversaire rencontré, sur cinq replays au maximum en 90 jours. Un vol de gibier probable ou deux tentatives dans des parties différentes peuvent suffire. Les nouvelles recherches automatiques concernent **Arabie** et **Désert d’Arabie**. Une alerte signale un indice historique ou un repère que tu as ajouté. Elle ne confirme aucune action en direct. Utilise **Tester le son** pour contrôler la sortie audio.
+- **AoE Dex**. Clique sur **Charger ma collection** et termine l’analyse de tous les comptes du favori suivi. Les alertes automatiques de pays attendent la fin de cette analyse. Les mentions manuelles **Vu** et **Capturé** s’appliquent au mode joué, 1v1 ou équipe. Épingler une autre collection dans AoE Dex conserve le profil suivi dans Match.
 
 ## Choisir une ouverture
 
@@ -90,6 +140,12 @@ En **Ultra simpliste**, coche **Blasons des civilisations en mode Ultra simplist
 ![Mode Ultra simpliste avec l’option des blasons activée](match-ultra.png)
 
 Si la partie masque les civilisations, le nom et le blason restent masqués. Si la civilisation est inconnue, le blason reste vide.
+
+<a id="credits"></a>
+
+## Retrouver les crédits
+
+Le lien **Crédits** reste en bas des réglages dans les vues simple et avancée, à côté des **CGU** et de l’**Historique**. Le bouton **À propos** déplie les autres commandes sur place. Tu peux aussi utiliser **Ctrl+F** et chercher « crédits ».
 
 ## Contenu de l’édition compilée
 
