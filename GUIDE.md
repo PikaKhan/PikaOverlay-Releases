@@ -1,22 +1,37 @@
 # Ta première partie avec PikaOverlay
 
-[Accueil](README.md) · [Guide PDF 1.1.04](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.1.04/PikaOverlay_Guide_1_1_04.pdf) · [Téléchargement Windows x64](https://github.com/PikaKhan/PikaOverlay-Releases/releases/latest) · [Catalogue PikaHorde](https://pikahorde.netlify.app/outils/pikaoverlay/bo/) · [Fiches de BO sur GitHub](BO.md)
+[Accueil](README.md) · [Guide PDF 1.1.15](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.1.15/PikaOverlay_Guide_1_1_15.pdf) · [Téléchargement Windows x64](https://github.com/PikaKhan/PikaOverlay-Releases/releases/latest) · [Catalogue PikaHorde](https://pikahorde.netlify.app/outils/pikaoverlay/bo/) · [Fiches de BO sur GitHub](BO.md)
 
 [Vérifier le téléchargement](#verification) · [Session et objectif Elo](#session) · [Hall of Shame](#hall) · [Alertes Lame et AoE Dex](#alertes) · [Crédits](#credits)
 
+[Site officiel en 12 langues](https://pikakhan.github.io/pikaoverlay/) · [Nouveautés](https://pikakhan.github.io/pikaoverlay/nouveautes.html)
+
 > [!IMPORTANT]
-> À la première ouverture de la 1.1.04, **Faible conso** est décoché, même si tu l’avais activé. PikaOverlay peut donc charger davantage de données. Pour limiter les téléchargements, recoche cette case dans **Réglages → Général** ou en haut à droite du Hall. Ton choix sera conservé aux prochains démarrages.
+> À partir de la 1.1.15, la mise à jour retire les anciennes versions reconnues après vérification de la nouvelle. Sauvegarde tes réglages et conserve une copie de tes fichiers personnalisés hors du dossier d’installation.
 
 <a id="installation"></a>
 
 ## Installer ou mettre à jour
 
-1. Si tu utilises déjà PikaOverlay, ouvre **Réglages → Général → Mises à jour de PikaOverlay** et clique sur **Sauvegarder maintenant**. Quitte ensuite l’application, y compris son icône près de l’horloge.
-2. Télécharge [PikaOverlay_Installation_1_1_04.exe](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.1.04/PikaOverlay_Installation_1_1_04.exe) sous **Assets**. Les archives « Source code » créées par GitHub contiennent la documentation du dépôt.
+1. Si tu utilises déjà PikaOverlay, ouvre **Réglages → Général → Mises à jour de PikaOverlay** et clique sur **Sauvegarder maintenant**. Détache l’ancienne icône de la barre des tâches. Quitte complètement PikaOverlay près de l’horloge, puis ferme les lecteurs associés. Minimiser laisse le programme actif.
+2. Télécharge [PikaOverlay_Installation_1_1_15.exe](https://github.com/PikaKhan/PikaOverlay-Releases/releases/download/v1.1.15/PikaOverlay_Installation_1_1_15.exe) sous **Assets**. Les archives « Source code » créées par GitHub contiennent la documentation du dépôt.
 3. Vérifie le fichier, puis ouvre-le avec ton compte Windows habituel. L’installation des dépendances nécessite Internet. Cette édition compilée utilise **CPython 3.14 x64** avec Tcl/Tk. Si tu as seulement une version plus ancienne, l’installeur te propose Python 3.14 via WinGet. Choisis ta langue, consulte les conditions et sélectionne les outils qui t’intéressent. Pour commencer, choisis **Match** et **BO**. Ajoute **Stats** pour préparer des fiches et **AoE Dex** pour suivre ta collection de pays. Garde tes réglages si tu fais une mise à jour.
-4. Ouvre PikaOverlay et choisis le profil AoE II à suivre dans **Match**. Pour essayer les raccourcis, commence par une partie contre l’IA.
+4. Attends la fin du nettoyage. Depuis le nouveau raccourci du Bureau, vérifie que le titre des Réglages indique **PikaOverlay v1.1.15**. Épingle ensuite ce lanceur une fois dans la barre des tâches.
+5. Choisis le profil AoE II à suivre dans **Match**. Pour essayer les raccourcis, commence par une partie contre l’IA.
 
 Dans **Mises à jour de PikaOverlay**, coche **Rechercher les mises à jour au démarrage** pour être averti dans les réglages quand une nouvelle version stable est disponible sur GitHub. Tu peux aussi cliquer sur **Vérifier maintenant**. L’installation reste manuelle.
+
+### Si une ancienne version se lance
+
+Le raccourci du Bureau utilise maintenant `%LOCALAPPDATA%\Programs\PikaMatchOverlay\PikaOverlay.exe`. Une ancienne icône épinglée peut encore viser un dossier numéroté. Quitte complètement l’application, détache cette icône puis épingle le nouveau lanceur. Relance PikaOverlay depuis l’icône et vérifie le numéro dans les Réglages. Si tu utilises le démarrage automatique, vérifie aussi le titre à la prochaine ouverture d’AoE II.
+
+### Où vont les fichiers des anciennes versions ?
+
+L’installateur retire les anciennes installations reconnues et leurs archives vérifiées. Il garde l’archive de la version courante pour ajouter des outils. Les réglages, favoris et bases de données restent dans ton profil. Les fichiers ajoutés ou modifiés qui ne correspondent pas aux références du programme sont mis à part dans `%LOCALAPPDATA%\PikaMatchOverlay\Fichiers-conserves`. Les programmes et scripts inconnus conservés reçoivent le suffixe `.inactif`.
+
+Si un fichier est verrouillé, ferme le programme qui l’utilise et clique sur **Réessayer**. Annuler interrompt le nettoyage. La nouvelle version reste installée et les versions déjà retirées ne sont pas restaurées.
+
+Les vérifications automatisées ont été réalisées sous Linux avec les appels Windows simulés. L’installation et le fonctionnement en partie restent à confirmer sur un PC Windows.
 
 <a id="verification"></a>
 
@@ -25,10 +40,10 @@ Dans **Mises à jour de PikaOverlay**, coche **Rechercher les mises à jour au d
 L’installeur ne porte pas de signature Authenticode. Dans le dossier de téléchargement, ouvre PowerShell et exécute cette commande.
 
 ```powershell
-Get-FileHash .\PikaOverlay_Installation_1_1_04.exe -Algorithm SHA256
+Get-FileHash .\PikaOverlay_Installation_1_1_15.exe -Algorithm SHA256
 ```
 
-Compare le résultat à [l’empreinte de la version 1.1.04](https://github.com/PikaKhan/PikaOverlay-Releases/blob/v1.1.04/SHA256SUMS.txt). La casse des lettres est sans importance. Si les valeurs diffèrent, n’ouvre pas le fichier. Cette comparaison contrôle l’intégrité du téléchargement. Elle n’authentifie pas l’éditeur.
+Compare le résultat à [l’empreinte de la version 1.1.15](https://github.com/PikaKhan/PikaOverlay-Releases/blob/v1.1.15/SHA256SUMS.txt). La casse des lettres est sans importance. Si les valeurs diffèrent, n’ouvre pas le fichier. Cette comparaison contrôle l’intégrité du téléchargement. Elle n’authentifie pas l’éditeur.
 
 <a id="session"></a>
 
@@ -75,6 +90,12 @@ Hors partie, le suivi vérifie au lancement puis toutes les heures quelles fiche
 - **Lame**. Dans **Match → Alertes adverses → Lame**, active la détection automatique si tu souhaites utiliser les replays. En duel RM classé, l’alerte vérifie les indices récents de l’adversaire rencontré, sur cinq replays au maximum en 90 jours. Un vol de gibier probable ou deux tentatives dans des parties différentes peuvent suffire. Les nouvelles recherches automatiques concernent **Arabie** et **Désert d’Arabie**. Une alerte signale un indice historique ou un repère que tu as ajouté. Elle ne confirme aucune action en direct. Utilise **Tester le son** pour contrôler la sortie audio.
 - **AoE Dex**. Clique sur **Charger ma collection** et termine l’analyse de tous les comptes du favori suivi. Les alertes automatiques de pays attendent la fin de cette analyse. Les mentions manuelles **Vu** et **Capturé** s’appliquent au mode joué, 1v1 ou équipe. Épingler une autre collection dans AoE Dex conserve le profil suivi dans Match.
 
+## Choisir les pays suivis dans AoE Dex
+
+Dans **Suivre des pays**, **Tout cocher** sélectionne les 250 pays et territoires, même si tu as appliqué un filtre. Pour ajouter uniquement les pays visibles, utilise **Suivre les résultats**. **Cocher uniquement** remplace ta sélection par un groupe de ta collection. **Tout décocher** vide la sélection.
+
+Ouvre le **Laboratoire du Prof** près d’**À propos** dans l’AoE Dex. Mira peut suivre les pays et les salons disponibles. Selene gère la minuterie des fiches de civilisation.
+
 ## Choisir une ouverture
 
 Pour jouer l’[Infinite Drush Huns](BO.md#infinite-drush-huns), ouvre **En partie → BO** et sélectionne le groupe **Huns**. La fiche de cinq pages est fournie dès l’installation. La variante générique reste disponible dans son propre groupe.
@@ -102,6 +123,8 @@ Pour changer la touche, ouvre **Raccourcis BO → Ligne suivante**, saisis ta co
 <a id="affichage"></a>
 
 ## Régler les overlays
+
+Si tu affiches Match avec **Ctrl+O** pendant le chargement, l’overlay regroupe les mises à jour. Quand le jeu repasse au premier plan, PikaOverlay relance l’affichage et les commandes sans ouvrir de fenêtre. Si l’affichage se fige encore, relève la version dans les Réglages et note si ouvrir le menu de fermeture rétablit les commandes.
 
 Pour ne conserver que la barre de contrôle, masque d’abord le bloc Match à l’aide de son bouton. **Ctrl+O** masque puis réaffiche les éléments que tu avais laissés visibles.
 
